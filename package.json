@@ -26,11 +26,11 @@
     },
     "homepage": "https://github.com/jesusgm/js-data-structures#readme",
     "devDependencies": {
-        "eslint-config-airbnb-base": "^14.2.0",
-        "eslint-plugin-import": "^2.22.0",
-        "jest": "^26.4.2",
-        "jest-cli": "^26.4.2",
-        "np": "^6.4.0"
+        "eslint-config-airbnb-base": "^15.0.0",
+        "eslint-plugin-import": "^2.32.0",
+        "jest": "^30.5.2",
+        "jest-cli": "^30.5.2",
+        "np": "^12.1.1"
     },
     "jest": {
         "collectCoverage": true,
@@ -40,6 +40,6 @@
         ]
     },
     "dependencies": {
-        "nodemon": "^2.0.4"
+        "nodemon": "^3.1.14"
     }
 }
